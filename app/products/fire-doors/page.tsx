@@ -703,7 +703,7 @@ export default function FireDoorsPage() {
 
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                   <div className="text-xs text-slate-500">
-                    Direct Sales Desk: <span className="font-bold text-[#001647]">+91 9871138134</span>
+                    Direct Sales Desk: <a href="tel:+911204015151" className="font-bold text-[#001647] whitespace-nowrap hover:text-[#B00201]">+91 1204015151</a> / <a href="tel:+919661228176" className="font-bold text-[#001647] whitespace-nowrap hover:text-[#B00201]">+91 9661228176</a>
                   </div>
 
                   <button

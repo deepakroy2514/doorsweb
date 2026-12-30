@@ -199,6 +199,12 @@ export default function Footer() {
                 Have A Question?
               </span>
               <a
+                href="tel:+911204015151"
+                className="mt-0.5 block text-xs font-bold text-white hover:text-[#FE5F01] transition-colors"
+              >
+                +91 1204015151
+              </a>
+              <a
                 href="tel:+919661228176"
                 className="mt-0.5 block text-xs font-bold text-white hover:text-[#FE5F01] transition-colors"
               >

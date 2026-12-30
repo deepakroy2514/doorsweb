@@ -80,6 +80,13 @@ export default function ScheduleAppointment() {
               </div>
               <div className="mt-3 flex flex-col sm:flex-row sm:items-center gap-4 text-xs font-bold text-[#001647]">
                 <a
+                  href="tel:+911204015151"
+                  className="flex items-center gap-2 hover:text-[#B00201] transition-colors"
+                >
+                  <Phone className="h-3.5 w-3.5 text-[#FE5F01]" />
+                  <span>+91 1204015151</span>
+                </a>
+                <a
                   href="tel:+919661228176"
                   className="flex items-center gap-2 hover:text-[#B00201] transition-colors"
                 >

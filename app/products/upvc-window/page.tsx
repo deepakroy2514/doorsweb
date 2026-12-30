@@ -325,7 +325,10 @@ export default function UPVCWindowsPage() {
               <div className="mt-8 space-y-4 border-t border-slate-200 pt-6">
                 <div className="flex items-center gap-3 text-sm text-slate-700">
                   <Phone className="h-5 w-5 text-[#FE5F01]" />
-                  <a href="tel:+919661228176" className="font-bold hover:text-[#001647]">+91 9661228176</a>
+                  <div className="space-y-1">
+                    <a href="tel:+911204015151" className="block font-bold hover:text-[#001647]">+91 1204015151</a>
+                    <a href="tel:+919661228176" className="block font-bold hover:text-[#001647]">+91 9661228176</a>
+                  </div>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-slate-700">
                   <Mail className="h-5 w-5 text-[#FE5F01]" />

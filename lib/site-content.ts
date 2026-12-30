@@ -330,7 +330,7 @@ const DEFAULT_WIDGETS: WidgetSettings = {
   announcementTickerText: "Zero-Tolerance Engineered Steel Openings & Fire Doors — Fabricated to Strict National Standards.",
   announcementLink: "/contact",
   emergencyPhoneBannerEnabled: true,
-  emergencyPhoneNumber: "+91 9661228176",
+  emergencyPhoneNumber: "+91 1204015151, +91 9661228176",
 };
 
 let inMemoryContent: SiteContent | null = null;
@@ -366,7 +366,7 @@ function mergeWithDefaults(parsed: Partial<SiteContent>): SiteContent {
       name: "DORPRIME",
       legalName: "Bihari Ji Ispat Udyog Private Limited",
       tagline: "Strong Doors. Safe Spaces.",
-      phone: "+91 9661228176",
+      phone: "+91 1204015151, +91 9661228176",
       whatsapp: "+91 9661228176",
       email: "contact@biharisteel.co.in",
       supportEmail: "sales@dorprime.com",

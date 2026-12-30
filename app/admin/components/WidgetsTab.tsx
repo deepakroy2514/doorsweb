@@ -32,7 +32,7 @@ export default function WidgetsTab({
     announcementTickerText: "Zero-Tolerance Engineered Steel Openings & Fire Doors — Fabricated to Strict National Standards.",
     announcementLink: "/contact",
     emergencyPhoneBannerEnabled: true,
-    emergencyPhoneNumber: "+91 9661228176",
+    emergencyPhoneNumber: "+91 1204015151, +91 9661228176",
   };
 
   const [formData, setFormData] = useState<WidgetSettings>({ ...currentWidgets });

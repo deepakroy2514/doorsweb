@@ -159,9 +159,14 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-xs">
                   <div className="flex items-center gap-2 text-slate-700">
                     <Phone className="h-4 w-4 text-[#001647] shrink-0" />
-                    <a href="tel:+919661228176" className="font-bold text-[#001647] hover:text-[#FE5F01]">
-                      +91 9661228176
-                    </a>
+                    <div className="space-y-1">
+                      <a href="tel:+911204015151" className="block font-bold text-[#001647] hover:text-[#FE5F01]">
+                        +91 1204015151
+                      </a>
+                      <a href="tel:+919661228176" className="block font-bold text-[#001647] hover:text-[#FE5F01]">
+                        +91 9661228176
+                      </a>
+                    </div>
                   </div>
 
                   <div className="flex items-center gap-2 text-slate-700">
@@ -197,9 +202,14 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-xs">
                   <div className="flex items-center gap-2 text-slate-700">
                     <Phone className="h-4 w-4 text-[#001647] shrink-0" />
-                    <a href="tel:+919661228176" className="font-bold text-[#001647] hover:text-[#FE5F01]">
-                      +91 9661228176
-                    </a>
+                    <div className="space-y-1">
+                      <a href="tel:+911204015151" className="block font-bold text-[#001647] hover:text-[#FE5F01]">
+                        +91 1204015151
+                      </a>
+                      <a href="tel:+919661228176" className="block font-bold text-[#001647] hover:text-[#FE5F01]">
+                        +91 9661228176
+                      </a>
+                    </div>
                   </div>
 
                   <div className="flex items-center gap-2 text-slate-700">

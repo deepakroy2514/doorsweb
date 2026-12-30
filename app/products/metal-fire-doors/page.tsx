@@ -807,8 +807,14 @@ export default function MetalFireDoorsPage() {
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider text-slate-500">Direct Inquiries</div>
                     <a
+                      href="tel:+911204015151"
+                      className="block text-base font-bold text-[#001647] hover:text-[#B00201] transition-colors"
+                    >
+                      +91 1204015151
+                    </a>
+                    <a
                       href="tel:+919661228176"
-                      className="text-base font-bold text-[#001647] hover:text-[#B00201] transition-colors"
+                      className="block text-base font-bold text-[#001647] hover:text-[#B00201] transition-colors"
                     >
                       +91 9661228176
                     </a>

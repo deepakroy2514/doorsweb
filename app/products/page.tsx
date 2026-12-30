@@ -379,11 +379,18 @@ export default function ProductsDirectoryPage() {
             </Link>
 
             <a
-              href="tel:+919871138134"
+              href="tel:+911204015151"
               className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors rounded-xs"
             >
               <Phone className="h-3.5 w-3.5 text-[#FE5F01]" />
-              <span>Call: +91 9871138134</span>
+              <span>Call: +91 1204015151</span>
+            </a>
+            <a
+              href="tel:+919661228176"
+              className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors rounded-xs"
+            >
+              <Phone className="h-3.5 w-3.5 text-[#FE5F01]" />
+              <span>Call: +91 9661228176</span>
             </a>
           </div>
         </div>
