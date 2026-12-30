@@ -180,6 +180,14 @@ const DEFAULT_CERTIFICATES: CertificateItem[] = [
     image: "/images/certificates/indiamart-trustseal.png",
     validity: "Verified",
   },
+  {
+    id: "ajeo-fire-test-report",
+    code: "Fire Door Test Report",
+    name: "Fire Resistance Testing – Metallic Hinged Double Leaf Fire Door",
+    authority: "AJEO Testing Labs Pvt. Ltd. (TC-14003)",
+    image: "/images/certificates/ajeo-fire-test-report.png",
+    validity: "Issued 02/09/2026",
+  },
 ];
 
 const DEFAULT_WHY_CHOOSE_US: WhyChooseUsItem[] = [

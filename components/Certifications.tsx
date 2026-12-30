@@ -55,6 +55,13 @@ export const certificatesList: CertificateItem[] = [
     authority: "Verified Business • Bihari Steel Solutions Pvt. Ltd.",
     image: "/images/certificates/indiamart-trustseal.png",
   },
+  {
+    id: "ajeo-fire-test-report",
+    code: "Fire Door Test Report",
+    name: "Fire Resistance Testing – Metallic Hinged Double Leaf Fire Door",
+    authority: "AJEO Testing Labs Pvt. Ltd. (TC-14003)",
+    image: "/images/certificates/ajeo-fire-test-report.png",
+  },
 ];
 
 export default function Certifications({ initialCertificates }: { initialCertificates?: CertificateItem[] } = {}) {
