@@ -315,7 +315,7 @@ const DEFAULT_SEO: SEOSettings = {
 
 const DEFAULT_WIDGETS: WidgetSettings = {
   whatsappButtonEnabled: true,
-  whatsappNumber: "+91 9871138134",
+  whatsappNumber: "+91 9661228176",
   whatsappGreetingText: "Connect with DORPRIME Engineering Team on WhatsApp for instant quote & drawings",
   whatsappPrefilledMessage: "Hello DORPRIME! I would like to inquire about certified fire doors and custom specifications.",
   announcementTickerEnabled: true,
@@ -359,7 +359,7 @@ function mergeWithDefaults(parsed: Partial<SiteContent>): SiteContent {
       legalName: "Bihari Ji Ispat Udyog Private Limited",
       tagline: "Strong Doors. Safe Spaces.",
       phone: "+91 1204015151",
-      whatsapp: "+91 9871138134",
+      whatsapp: "+91 9661228176",
       email: "contact@biharisteel.co.in",
       supportEmail: "sales@dorprime.com",
       headOffice: "D-201, Sector 63, Noida, UP",

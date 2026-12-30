@@ -266,7 +266,7 @@ export default function Footer() {
       {/* 5. FLOATING WHATSAPP CHAT BUTTON */}
       <aside aria-label="WhatsApp quick connect" className="fixed bottom-6 right-6 z-40">
         <a
-          href="https://wa.me/911204015151?text=Hello%20DORPRIME,%20I%20would%20like%20to%20inquire%20about%20fire%20doors%20and%20steel%20openings."
+          href="https://wa.me/919661228176?text=Hello%20DORPRIME,%20I%20would%20like%20to%20inquire%20about%20fire%20doors%20and%20steel%20openings."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat on WhatsApp"

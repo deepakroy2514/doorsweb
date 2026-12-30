@@ -25,7 +25,7 @@ export default function WidgetsTab({
 }: WidgetsTabProps) {
   const currentWidgets = content.widgets || {
     whatsappButtonEnabled: true,
-    whatsappNumber: "+91 9871138134",
+    whatsappNumber: "+91 9661228176",
     whatsappGreetingText: "Connect with DORPRIME Engineering Team on WhatsApp for instant quote & drawings",
     whatsappPrefilledMessage: "Hello DORPRIME! I would like to inquire about certified fire doors and custom specifications.",
     announcementTickerEnabled: true,
@@ -108,7 +108,7 @@ export default function WidgetsTab({
             </label>
             <input
               type="text"
-              placeholder="+91 9871138134"
+              placeholder="+91 9661228176"
               value={formData.whatsappNumber}
               onChange={(e) => handleChange("whatsappNumber", e.target.value)}
               className="w-full px-3 py-2 rounded-lg border border-slate-300 font-mono text-slate-900 focus:ring-2 focus:ring-emerald-600 focus:outline-hidden"

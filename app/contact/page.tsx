@@ -223,7 +223,7 @@ export default function ContactPage() {
                     </span>
                   </div>
                   <a
-                    href="https://wa.me/911204015151?text=Hello%20DORPRIME,%20I%20have%20an%20inquiry%20regarding%20fire%20doors%20and%20steel%20fabrication."
+                    href="https://wa.me/919661228176?text=Hello%20DORPRIME,%20I%20have%20an%20inquiry%20regarding%20fire%20doors%20and%20steel%20fabrication."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-[#25D366] px-4 py-2 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#20bd5a] transition-colors shrink-0"
