@@ -726,7 +726,7 @@ export default function FireHoseCabinetsPage() {
 
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                   <div className="text-xs text-slate-500">
-                    Direct Plant Line: <span className="font-bold text-[#001647]">+91 1204015151</span>
+                    Direct Plant Line: <span className="font-bold text-[#001647]">+91 9661228176</span>
                   </div>
 
                   <button

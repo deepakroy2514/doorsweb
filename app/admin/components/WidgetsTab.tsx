@@ -32,7 +32,7 @@ export default function WidgetsTab({
     announcementTickerText: "Zero-Tolerance Engineered Steel Openings & Fire Doors — Fabricated to Strict National Standards.",
     announcementLink: "/contact",
     emergencyPhoneBannerEnabled: true,
-    emergencyPhoneNumber: "+91 1204015151",
+    emergencyPhoneNumber: "+91 9661228176",
   };
 
   const [formData, setFormData] = useState<WidgetSettings>({ ...currentWidgets });
@@ -234,7 +234,7 @@ export default function WidgetsTab({
               value={formData.emergencyPhoneNumber}
               onChange={(e) => handleChange("emergencyPhoneNumber", e.target.value)}
               className="w-full px-3 py-2 rounded-lg border border-slate-300 font-mono text-slate-900 focus:ring-2 focus:ring-[#FE5F01] focus:outline-hidden"
-              placeholder="+91 1204015151"
+              placeholder="+91 9661228176"
             />
           </div>
 

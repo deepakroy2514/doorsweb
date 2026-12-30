@@ -116,10 +116,10 @@ export default function Navbar() {
                   Direct Inquiries
                 </div>
                 <a
-                  href="tel:+911204015151"
+                  href="tel:+919661228176"
                   className="text-sm font-bold text-[#001647] hover:text-[#B00201] transition-colors"
                 >
-                  +91 1204015151
+                  +91 9661228176
                 </a>
               </div>
             </div>
@@ -365,9 +365,9 @@ export default function Navbar() {
         <div className="border-t border-slate-200 bg-white px-6 py-4 md:hidden">
           {/* Quick Mobile Contact Links */}
           <div className="mb-4 flex flex-col gap-2 border-b border-slate-100 pb-4 text-xs font-medium text-slate-700">
-            <a href="tel:+911204015151" className="flex items-center gap-2 text-[#001647] font-bold">
+            <a href="tel:+919661228176" className="flex items-center gap-2 text-[#001647] font-bold">
               <Phone className="h-3.5 w-3.5 text-[#B00201]" />
-              <span>+91 1204015151</span>
+              <span>+91 9661228176</span>
             </a>
             <a href="mailto:contact@biharisteel.co.in" className="flex items-center gap-2 text-[#001647] font-bold">
               <Mail className="h-3.5 w-3.5 text-[#FE5F01]" />

@@ -634,10 +634,10 @@ export default function WoodenFireDoorsPage() {
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider text-slate-500">Direct Inquiries</div>
                     <a
-                      href="tel:+911204015151"
+                      href="tel:+919661228176"
                       className="text-base font-bold text-[#001647] hover:text-[#B00201] transition-colors"
                     >
-                      +91 1204015151
+                      +91 9661228176
                     </a>
                     <div className="text-xs text-slate-500">Mon - Sat: 9:00 AM - 7:00 PM</div>
                   </div>

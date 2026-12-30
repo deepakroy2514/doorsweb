@@ -462,11 +462,11 @@ export default function AboutPage() {
               </Link>
 
               <a
-                href="tel:+911204015151"
+                href="tel:+919661228176"
                 className="inline-flex items-center gap-2 border-2 border-[#001647] bg-white px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#001647] transition-colors hover:bg-[#001647] hover:text-white"
               >
                 <Phone className="h-4 w-4 text-[#FE5F01]" />
-                <span>+91 1204015151</span>
+                <span>+91 9661228176</span>
               </a>
             </div>
           </div>

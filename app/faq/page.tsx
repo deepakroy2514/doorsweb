@@ -390,11 +390,11 @@ export default function FAQPage() {
                 </Link>
 
                 <a
-                  href="tel:+911204015151"
+                  href="tel:+919661228176"
                   className="inline-flex items-center gap-2 border border-slate-300 bg-white px-5 py-3 text-xs font-bold uppercase tracking-wider text-slate-800 hover:border-[#001647] transition-colors"
                 >
                   <Phone className="h-4 w-4 text-[#FE5F01]" />
-                  <span>+91 1204015151</span>
+                  <span>+91 9661228176</span>
                 </a>
               </div>
             </div>

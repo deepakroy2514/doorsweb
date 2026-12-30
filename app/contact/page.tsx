@@ -159,8 +159,8 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-xs">
                   <div className="flex items-center gap-2 text-slate-700">
                     <Phone className="h-4 w-4 text-[#001647] shrink-0" />
-                    <a href="tel:+911204015151" className="font-bold text-[#001647] hover:text-[#FE5F01]">
-                      +91 1204015151
+                    <a href="tel:+919661228176" className="font-bold text-[#001647] hover:text-[#FE5F01]">
+                      +91 9661228176
                     </a>
                   </div>
 
@@ -197,8 +197,8 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-xs">
                   <div className="flex items-center gap-2 text-slate-700">
                     <Phone className="h-4 w-4 text-[#001647] shrink-0" />
-                    <a href="tel:+911204015151" className="font-bold text-[#001647] hover:text-[#FE5F01]">
-                      +91 1204015151
+                    <a href="tel:+919661228176" className="font-bold text-[#001647] hover:text-[#FE5F01]">
+                      +91 9661228176
                     </a>
                   </div>
 
@@ -326,7 +326,7 @@ export default function ContactPage() {
                             required
                             value={formData.phone}
                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                            placeholder="+91 1204015151"
+                            placeholder="+91 9661228176"
                             className="w-full border border-slate-300 bg-white px-3.5 py-2.5 text-xs text-slate-900 focus:border-[#001647] focus:outline-none"
                           />
                         </div>
