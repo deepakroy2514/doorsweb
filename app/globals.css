@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Navy Palette (from official DORPRIME identity) */
+  --color-brand-navy-50: #f0f4fa;
+  --color-brand-navy-100: #dee7f4;
+  --color-brand-navy-200: #bfd3eb;
+  --color-brand-navy-300: #8fb7dc;
+  --color-brand-navy-400: #5892c9;
+  --color-brand-navy-500: #0d4da0;
+  --color-brand-navy-600: #012b70;
+  --color-brand-navy-700: #011f54;
+  --color-brand-navy-800: #001647;
+  --color-brand-navy-900: #000f3a;
+  --color-brand-navy: #001647;
+
+  /* Brand Fire Red / Door Crimson Palette */
+  --color-brand-red-50: #fef2f2;
+  --color-brand-red-100: #fde2e2;
+  --color-brand-red-200: #fbc8c8;
+  --color-brand-red-300: #f7a0a0;
+  --color-brand-red-400: #f06767;
+  --color-brand-red-500: #dc2626;
+  --color-brand-red-600: #c41010;
+  --color-brand-red-700: #b00201;
+  --color-brand-red-800: #8f0302;
+  --color-brand-red-900: #6b0101;
+  --color-brand-red: #b00201;
+
+  /* Brand Safety Orange Palette */
+  --color-brand-orange-50: #fff6ee;
+  --color-brand-orange-100: #ffead6;
+  --color-brand-orange-200: #fed3ad;
+  --color-brand-orange-300: #fdb375;
+  --color-brand-orange-400: #fd8638;
+  --color-brand-orange-500: #fe5f01;
+  --color-brand-orange-600: #e34d00;
+  --color-brand-orange-700: #b83a00;
+  --color-brand-orange-800: #912e00;
+  --color-brand-orange-900: #752600;
+  --color-brand-orange: #fe5f01;
+
+  /* Precision Architectural Steel & Slate */
+  --color-brand-steel-50: #f8fafc;
+  --color-brand-steel-100: #f1f5f9;
+  --color-brand-steel-200: #e2e8f0;
+  --color-brand-steel-300: #cbd5e1;
+  --color-brand-steel-400: #94a3b8;
+  --color-brand-steel-500: #64748b;
+  --color-brand-steel-600: #475569;
+  --color-brand-steel-700: #334155;
+  --color-brand-steel-800: #1e293b;
+  --color-brand-steel-900: #0f172a;
+  --color-brand-steel: #475569;
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+}
+
+/* Light Clean Architectural Base */
+html,
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Continuous Hardware-Accelerated Marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

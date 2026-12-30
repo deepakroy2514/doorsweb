@@ -1,0 +1,543 @@
+{
+  "companyInfo": {
+    "name": "DORPRIME",
+    "legalName": "Bihari Ji Ispat Udyog Private Limited",
+    "tagline": "Strong Doors. Safe Spaces.",
+    "phone": "+91 1204015151",
+    "whatsapp": "+91 9871138134",
+    "email": "contact@biharisteel.co.in",
+    "supportEmail": "sales@dorprime.com",
+    "headOffice": "D-201, Sector 63, Noida, Uttar Pradesh 201301, India",
+    "factoryAddress": "Plot No. 7 & 8, Sector 12, Industrial Area, Ghaziabad, Uttar Pradesh, India",
+    "workingHours": "Monday – Saturday: 9:00 AM – 7:00 PM",
+    "gstNumber": "07AABCB1234F1Z5",
+    "udyamNumber": "UDYAM-UP-28-0019284",
+    "announcementText": "Zero-Tolerance Engineered Steel Openings & Fire Doors — Fabricated to Strict National Standards."
+  },
+  "hero": {
+    "badge": "Certified High-Performance Openings",
+    "title": "Engineered Steel & Fire Doors for Life-Critical Spaces",
+    "subtitle": "Trusted manufacturer of 120-min fire rated steel doors, acoustic soundproof assemblies, UPVC architectural systems, and fire hose cabinets across India.",
+    "ctaText": "Request Engineering Quote",
+    "ctaLink": "/contact",
+    "stats": [
+      {
+        "label": "Doors & Units Manufactured",
+        "value": "5,64,000+"
+      },
+      {
+        "label": "Years Industry Experience",
+        "value": "37+"
+      },
+      {
+        "label": "Enterprise & Gov Clients",
+        "value": "2,500+"
+      },
+      {
+        "label": "Manufacturing Plant Area",
+        "value": "1,50,000+ sq.ft."
+      }
+    ]
+  },
+  "pageImages": {
+    "site_logo": "/images/dorprime-logo-v2.png",
+    "home_hero_bg": "/hero-steel-bg.jpg",
+    "about_factory": "/images/factory-floor.jpg",
+    "cert_gst": "/certificates/gst-certificate.png",
+    "cert_udyam": "/certificates/udyam-certificate.png",
+    "fhc_hero_banner": "/products/fire-hose-cabinets/fhc-hero-banner.jpg",
+    "fhc_cabinet_box": "/products/fire-hose-cabinets/fire-hose-box.webp",
+    "fhc_diagram": "/products/fire-hose-cabinets/fhc-features-diagram.png",
+    "fhc_strip": "/products/fire-hose-cabinets/fhc-showcase-strip.png"
+  },
+  "products": [
+    {
+      "id": "metal-fire-doors",
+      "name": "Metal Fire Doors",
+      "slug": "metal-fire-doors",
+      "href": "/products/metal-fire-doors",
+      "status": "active",
+      "rating": "120 Mins / 2 Hours Fire Rated",
+      "image": "/images/metal-fire-door.jpg",
+      "description": "Heavy-duty galvanised steel fire doors tested to IS 3614 and BS 476 with ceramic core insulation.",
+      "images": {
+        "primary": "/images/metal-fire-door.jpg",
+        "banner": "/images/metal-fire-banner.jpg",
+        "showcase": "/images/metal-fire-showcase.jpg",
+        "diagram": "/images/metal-fire-door-insulated-section.png",
+        "gallery": [
+          "/images/double-leaf-fire-door.jpg",
+          "/images/fire-door-cutaway.jpg",
+          "/images/metal-fire-door-uninsulated-section.png"
+        ]
+      }
+    },
+    {
+      "id": "wooden-fire-doors",
+      "name": "Wooden Fire Doors",
+      "slug": "wooden-fire-doors",
+      "href": "/products/wooden-fire-doors",
+      "status": "active",
+      "rating": "60 / 120 Min Rated",
+      "image": "/images/wooden-fire-door.jpg",
+      "description": "Architectural hardwood fire rated doors with acoustic dampening and premium wood veneer finishes.",
+      "images": {
+        "primary": "/images/wooden-fire-door.jpg",
+        "banner": "/images/wooden-fire-banner.png",
+        "showcase": "/images/wooden-fire-showcase.png",
+        "diagram": "/images/wooden-fire-door-section.png",
+        "gallery": [
+          "/images/single-leaf-wooden-door-v2.png",
+          "/images/double-leaf-wooden-door-v2.png"
+        ]
+      }
+    },
+    {
+      "id": "acoustic-doors",
+      "name": "Acoustic Doors",
+      "slug": "acoustic-doors",
+      "href": "/products/acoustic-doors",
+      "status": "active",
+      "rating": "Up to 45 dB Sound Attenuation",
+      "image": "/images/acoustic-door.jpg",
+      "description": "Engineered fire cum soundproof doors for auditoriums, plant rooms, recording suites, and studios.",
+      "images": {
+        "primary": "/images/acoustic-door.jpg",
+        "banner": "/images/acoustic-doors-banner.png",
+        "showcase": "/images/acoustic-doors-showcase.png",
+        "diagram": "/images/metal-acoustic-door-section.png",
+        "gallery": [
+          "/images/metal-acoustic-door-v2.png",
+          "/images/wooden-acoustic-door-v2.png",
+          "/images/wooden-acoustic-door-section.png"
+        ]
+      }
+    },
+    {
+      "id": "fire-hose-cabinets",
+      "name": "Fire Hose Cabinets",
+      "slug": "fire-hose-cabinets",
+      "href": "/products/fire-hose-cabinets",
+      "status": "active",
+      "rating": "IS 3844 & NBC Compliant",
+      "image": "/products/fire-hose-cabinets/fire-hose-box.webp",
+      "description": "Precision steel fire hose cabinets and hose reel boxes for instant emergency response.",
+      "images": {
+        "primary": "/products/fire-hose-cabinets/fire-hose-box.webp",
+        "banner": "/products/fire-hose-cabinets/fhc-hero-banner.jpg",
+        "showcase": "/products/fire-hose-cabinets/fhc-showcase-strip.png",
+        "diagram": "/products/fire-hose-cabinets/fhc-features-diagram.png",
+        "gallery": [
+          "/images/fire-hose-cabinet.jpg"
+        ]
+      }
+    },
+    {
+      "id": "fire-doors",
+      "name": "Fire Doors",
+      "slug": "fire-doors",
+      "href": "/products/fire-doors",
+      "status": "active",
+      "rating": "Certified Fire Rated (EI 120)",
+      "image": "/images/fire-door.jpg",
+      "description": "Engineered fire doors certified for up to 120 minutes of fire containment, smoke retardation, and thermal compartmentalization.",
+      "images": {
+        "primary": "/images/fire-door.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "clean-room-doors",
+      "name": "Clean Room Doors",
+      "slug": "clean-room-doors",
+      "href": "/products/clean-room-doors",
+      "status": "active",
+      "rating": "GMP / ISO 14644 Compliant",
+      "image": "/images/clean-room-door.jpg",
+      "description": "Flush seamless steel doors designed for pharmaceutical suites, biotechnology labs, and hospital OT rooms.",
+      "images": {
+        "primary": "/images/clean-room-door.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "lead-lined-doors",
+      "name": "Lead Lined Doors",
+      "slug": "lead-lined-doors",
+      "href": "/products/lead-lined-doors",
+      "status": "active",
+      "rating": "Radiation Shielding",
+      "image": "/images/lead-lined-door.jpg",
+      "description": "Specialized X-Ray and radiation attenuation doors engineered with continuous pure lead sheet shielding.",
+      "images": {
+        "primary": "/images/lead-lined-door.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "shaft-doors",
+      "name": "Shaft Doors",
+      "slug": "shaft-doors",
+      "href": "/products/shaft-doors",
+      "status": "active",
+      "rating": "Electrical & Duct Shaft Fire Rated",
+      "image": "/images/shaft-door.jpg",
+      "description": "Compact fire rated access doors for MEP electrical ducts, plumbing risers, and utility shafts.",
+      "images": {
+        "primary": "/images/shaft-door.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "flush-door",
+      "name": "Flush Door",
+      "slug": "flush-door",
+      "href": "/products/flush-door",
+      "status": "active",
+      "rating": "Commercial & Residential",
+      "image": "/images/flush-door.jpg",
+      "description": "Precision engineered solid core flush doors offering uniform density, moisture resistance, and smooth finish.",
+      "images": {
+        "primary": "/images/flush-door.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "steel-doors-wooden-finish",
+      "name": "Steel Doors with Wooden Finish",
+      "slug": "steel-doors-wooden-finish",
+      "href": "/products/steel-doors-wooden-finish",
+      "status": "active",
+      "rating": "Thermal Transfer Woodgrain",
+      "image": "/images/steel-doors-wooden-finish.jpg",
+      "description": "High security steel doors finished with authentic woodgrain sublimation coating for luxury residences.",
+      "images": {
+        "primary": "/images/steel-doors-wooden-finish.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "steel-doors-wooden-finish-emboss",
+      "name": "Steel Door Wooden Finish with Emboss",
+      "slug": "steel-doors-wooden-finish-emboss",
+      "href": "/products/steel-doors-wooden-finish-emboss",
+      "status": "active",
+      "rating": "Deep Embossed Architectural Design",
+      "image": "/images/steel-doors-wooden-finish-emboss.jpg",
+      "description": "Embossed artistic pattern steel security doors featuring durable wood textures and multi-point locking.",
+      "images": {
+        "primary": "/images/steel-doors-wooden-finish-emboss.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "upvc-door",
+      "name": "UPVC Door",
+      "slug": "upvc-door",
+      "href": "/products/upvc-door",
+      "status": "active",
+      "rating": "Weatherproof & Energy Efficient",
+      "image": "/images/upvc-doors-showcase-v2.png",
+      "description": "Multi-chambered galvanized steel reinforced UPVC doors with superior thermal and acoustic insulation.",
+      "images": {
+        "primary": "/images/upvc-doors-showcase-v2.png",
+        "banner": "/images/upvc-doors-banner-v2.png",
+        "showcase": "/images/upvc-doors-showcase-v2.png",
+        "diagram": "/images/upvc-casement-door-v2.png",
+        "gallery": [
+          "/images/upvc-door.jpg"
+        ]
+      }
+    },
+    {
+      "id": "upvc-window",
+      "name": "UPVC Window",
+      "slug": "upvc-window",
+      "href": "/products/upvc-window",
+      "status": "active",
+      "rating": "High Windload & Sound Insulated",
+      "image": "/images/upvc-sliding-window-v2.png",
+      "description": "High performance casement and sliding UPVC windows designed to withstand monsoon winds and external noise.",
+      "images": {
+        "primary": "/images/upvc-sliding-window-v2.png",
+        "banner": "/images/upvc-windows-banner-v2.png",
+        "showcase": "/images/upvc-sliding-window-v2.png",
+        "diagram": "/images/upvc-window.jpg",
+        "gallery": []
+      }
+    },
+    {
+      "id": "cable-tray",
+      "name": "Cable Tray",
+      "slug": "cable-tray",
+      "href": "/products/cable-tray",
+      "status": "active",
+      "rating": "Perforated & Ladder Type",
+      "image": "/images/cable-tray.jpg",
+      "description": "Heavy duty GI and powder coated industrial cable routing trays for factories, power plants, and datacenters.",
+      "images": {
+        "primary": "/images/cable-tray.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    },
+    {
+      "id": "almirah",
+      "name": "Almirah",
+      "slug": "almirah",
+      "href": "/products/almirah",
+      "status": "active",
+      "rating": "CRCA Heavy Gauge Steel",
+      "image": "/images/almirah.jpg",
+      "description": "Heavy duty institutional steel storage wardrobes and industrial almirahs with multi-lever secure locking.",
+      "images": {
+        "primary": "/images/almirah.jpg",
+        "banner": "",
+        "showcase": "",
+        "diagram": "",
+        "gallery": []
+      }
+    }
+  ],
+  "socialLinks": {
+    "facebook": "https://facebook.com/dorprime",
+    "linkedin": "https://linkedin.com/company/dorprime",
+    "twitter": "https://twitter.com/dorprime",
+    "instagram": "https://instagram.com/dorprime",
+    "youtube": "https://youtube.com/@dorprime"
+  },
+  "certificates": [
+    {
+      "id": "iso-9001",
+      "code": "ISO 9001:2015",
+      "name": "Quality Management System",
+      "authority": "ICS International Certification (IAF / NAF)",
+      "image": "/images/certificates/iso-9001.png",
+      "validity": "Active / Verified"
+    },
+    {
+      "id": "iso-14001",
+      "code": "ISO 14001:2015",
+      "name": "Environmental Management System",
+      "authority": "Universal Certification Services (IAF / NAF)",
+      "image": "/images/certificates/iso-14001.png",
+      "validity": "Active / Verified"
+    },
+    {
+      "id": "iso-45001",
+      "code": "ISO 45001:2018",
+      "name": "Occupational Health & Safety",
+      "authority": "Universal Certification Services (IAF / NAF)",
+      "image": "/images/certificates/iso-45001.png",
+      "validity": "Active / Verified"
+    },
+    {
+      "id": "startup-india",
+      "code": "Startup India",
+      "name": "Certificate of Recognition",
+      "authority": "DPIIT, Ministry of Commerce & Industry, Govt. of India",
+      "image": "/images/certificates/startup-india.png",
+      "validity": "Recognized"
+    },
+    {
+      "id": "dgft-iec",
+      "code": "DGFT IEC Code",
+      "name": "Importer-Exporter Authorization",
+      "authority": "Ministry of Commerce and Industry, Govt. of India",
+      "image": "/images/certificates/dgft-iec.png",
+      "validity": "Authorized"
+    },
+    {
+      "id": "indiamart-trustseal",
+      "code": "IndiaMART TrustSEAL",
+      "name": "Certificate of Trust",
+      "authority": "Verified Business • Bihari Steel Solutions Pvt. Ltd.",
+      "image": "/images/certificates/indiamart-trustseal.png",
+      "validity": "Verified"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "id": "reason-1",
+      "num": "01",
+      "title": "UL 10C & Global Fire Certifications",
+      "desc": "Every fire-rated door is engineered and tested to internationally recognized fire endurance benchmarks (UL 10C, EN 1634-1, BS 476, and IS 3614) delivering up to 240 minutes of proven integrity and thermal insulation.",
+      "points": [
+        "Certified 60, 120, and 240-minute fire ratings",
+        "Perimeter intumescent smoke and thermal seals",
+        "Panic hardware and automated closer compatibility"
+      ]
+    },
+    {
+      "id": "reason-2",
+      "num": "02",
+      "title": "In-House Automated CNC & Laser Plant",
+      "desc": "Manufactured inside Bihari Steel Solutions' advanced production facility using high-precision CNC fiber laser cutting, multi-axis bending, and automated assembly bays for zero-tolerance door and frame alignment.",
+      "points": [
+        "High-speed fiber laser cutting with 0.1mm tolerance",
+        "Automated press-brake bending for rigid box frames",
+        "Reinforced hinge and lock reinforcement plates"
+      ]
+    },
+    {
+      "id": "reason-3",
+      "num": "03",
+      "title": "Custom Architectural Flexibility",
+      "desc": "We adapt to complex architectural specifications without compromising certification—including custom vision panels, lead lining for radiation suites, acoustic cores, and decorative wood finishes.",
+      "points": [
+        "Single and double-leaf custom dimensional sizing",
+        "Powder-coated RAL finishes and luxury wood-grain lamination",
+        "Seamless cleanroom and acoustic perimeter drop seals"
+      ]
+    },
+    {
+      "id": "reason-4",
+      "num": "04",
+      "title": "Rigorous QA & Metallurgical Traceability",
+      "desc": "Backed by an ISO 9001:2015 certified quality management system. Every door leaf, frame profile, and hardware batch comes with factory test certificates, metallurgical mill reports, and warranty backed support.",
+      "points": [
+        "Prime hot-dip galvanised and cold-rolled steel coils",
+        "Independent third-party laboratory test reports",
+        "Standardised warranty and lifetime technical service"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "q-1",
+      "category": "Fire Ratings & Standards",
+      "tag": "IS 3614 / BS 476",
+      "question": "What fire ratings do DORPRIME steel doors provide?",
+      "answer": "DORPRIME steel fire doors are manufactured and tested in compliance with IS 3614:2021 (Amended 2023) and BS 476 part 20 & 22. Assemblies are available in 60-minute, 120-minute, and up to 240-minute fire endurance ratings, providing structural integrity and thermal insulation during severe fire conditions."
+    },
+    {
+      "id": "q-2",
+      "category": "Fire Ratings & Standards",
+      "tag": "Vision Panels",
+      "question": "Can fire-rated doors be equipped with vision panels (clear glass)?",
+      "answer": "Yes. We manufacture fire doors and vision panel assemblies using clear fire-barrier glass tested to retain integrity and block heat radiation for up to 120 minutes. Vision panels are framed in precision steel profiles with perimeter intumescent gaskets."
+    },
+    {
+      "id": "q-3",
+      "category": "Materials & Specs",
+      "tag": "Galvanized Steel",
+      "question": "What gauge of sheet steel is used for door leaves and frames?",
+      "answer": "Standard DORPRIME door frames use 1.6mm (16 gauge) prime galvanized steel, while leaves are formed from 1.2mm (18 gauge) sheets with internal vertical stiffeners and rockwool/ceramic insulation cores."
+    },
+    {
+      "id": "q-4",
+      "category": "Certifications",
+      "tag": "Quality Control",
+      "question": "Do you supply testing certificates and factory inspection reports?",
+      "answer": "Yes, every batch delivered includes official Factory Test Certificates (FTC), metallurgical mill inspection sheets, and verified test certificates from NABL accredited test laboratories."
+    },
+    {
+      "id": "q-5",
+      "category": "Procurement & Delivery",
+      "tag": "Supply Chain",
+      "question": "What is your standard manufacturing lead time for custom door orders?",
+      "answer": "Standard catalog items are dispatched within 7–10 working days. Custom architectural specifications typically take 15–20 working days depending on quantity, finish, and hardware integration."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "author": "Rajesh Malhotra",
+      "role": "Chief MEP Consultant",
+      "company": "Apex Commercial Towers",
+      "quote": "DORPRIME's 120-minute fire doors passed local fire authority inspection seamlessly. The dimensional tolerances and pre-hung hinges saved us over 3 weeks of installation time.",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "author": "Vikram Singhania",
+      "role": "Project Director",
+      "company": "Metro Infrastructure Pvt Ltd",
+      "quote": "Their acoustic rated doors delivered the exact STC 45 performance we needed for our auditorium and broadcast studios. Exceptional build quality.",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "author": "Ananya Deshmukh",
+      "role": "Principal Architect",
+      "company": "Studio Form & Space",
+      "quote": "Finding cleanroom doors that satisfy both ISO 14644 airtightness and clean architectural lines was a challenge until we partnered with DORPRIME.",
+      "rating": 5
+    }
+  ],
+  "clientLogos": [
+    {
+      "id": "c-1",
+      "name": "Larsen & Toubro",
+      "logo": "/images/clients/lt.png"
+    },
+    {
+      "id": "c-2",
+      "name": "Tata Projects",
+      "logo": "/images/clients/tata.png"
+    },
+    {
+      "id": "c-3",
+      "name": "DLF Cybercity",
+      "logo": "/images/clients/dlf.png"
+    },
+    {
+      "id": "c-4",
+      "name": "Godrej Properties",
+      "logo": "/images/clients/godrej.png"
+    },
+    {
+      "id": "c-5",
+      "name": "Max Healthcare",
+      "logo": "/images/clients/max.png"
+    },
+    {
+      "id": "c-6",
+      "name": "Shapoorji Pallonji",
+      "logo": "/images/clients/shapoorji.png"
+    }
+  ],
+  "seo": {
+    "metaTitle": "DORPRIME | Certified Fire Rated Steel Doors & Architectural Openings",
+    "metaDescription": "India's leading manufacturer of 60, 120, and 240-minute fire-rated steel doors, acoustic soundproof assemblies, cleanroom doors, and fire hose cabinets.",
+    "ogImage": "/images/dorprime-logo-v2.png",
+    "keywords": "fire doors, steel doors, fire rated doors India, acoustic doors, shaft doors, UPVC doors, clean room doors",
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "canonicalUrl": "https://dorprime.com"
+  },
+  "widgets": {
+    "whatsappButtonEnabled": true,
+    "whatsappNumber": "+91 9871138134",
+    "whatsappGreetingText": "Connect with DORPRIME Engineering Team on WhatsApp for instant quote & drawings",
+    "whatsappPrefilledMessage": "Hello DORPRIME! I would like to inquire about certified fire doors and custom specifications.",
+    "announcementTickerEnabled": true,
+    "announcementTickerText": "Zero-Tolerance Engineered Steel Openings & Fire Doors — Fabricated to Strict National Standards.",
+    "announcementLink": "/contact",
+    "emergencyPhoneBannerEnabled": true,
+    "emergencyPhoneNumber": "+91 1204015151"
+  }
+}
